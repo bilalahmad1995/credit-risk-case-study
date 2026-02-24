@@ -1,0 +1,29 @@
+cat > .gitignore <<'EOF'
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (do not commit raw datasets)
+data/
+*.xlsx
+*.xls
+*.csv
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+EOF
