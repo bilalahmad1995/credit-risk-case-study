@@ -1,4 +1,4 @@
-cat > README.md <<'EOF'
+
 
 # Credit Risk Case Study
 
